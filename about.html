@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About Kiran R - Data Scientist with expertise in machine learning, AI, and predictive analytics">
+    <meta name="keywords" content="data scientist, machine learning engineer, AI specialist, about kiran r">
+    <title>About Me - Kiran R | Data Science Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .card-hover { transition: all 0.3s ease; }
+        .card-hover:hover { transform: translateY(-5px); box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1); }
+        .fade-in { animation: fadeIn 0.6s ease-in; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <a href="index.html" class="text-2xl font-bold text-gray-800">Kiran R</a>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Home</a>
+                    <a href="about.html" class="text-blue-600 px-3 py-2 rounded-md text-sm font-medium">About</a>
+                    <a href="projects.html" class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Projects</a>
+                    <a href="skills.html" class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Skills</a>
+                    <a href="education.html" class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Education</a>
+                    <a href="certifications.html" class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Certifications</a>
+                    <a href="process.html" class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Process</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-button" class="text-gray-700 hover:text-blue-600">
+                        <i data-lucide="menu" class="h-6 w-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-white border-t border-gray-200">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="index.html" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Home</a>
+                <a href="about.html" class="block px-3 py-2 text-blue-600">About</a>
+                <a href="projects.html" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Projects</a>
+                <a href="skills.html" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Skills</a>
+                <a href="education.html" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Education</a>
+                <a href="certifications.html" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Certifications</a>
+                <a href="process.html" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Process</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="gradient-bg pt-24 pb-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center fade-in">
+                <h1 class="text-4xl md:text-5xl font-bold text-white mb-4">About Me</h1>
+                <p class="text-xl text-white opacity-90">Passionate Data Scientist & AI Engineer</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-3 gap-12">
+                <!-- Profile Section -->
+                <div class="lg:col-span-1">
+                    <div class="bg-white rounded-lg shadow-lg p-8 card-hover">
+                        <div class="text-center mb-6">
+                            <img src="https://via.placeholder.com/200x200/667eea/ffffff?text=KR" alt="Kiran R" class="w-32 h-32 rounded-full mx-auto mb-4 border-4 border-blue-100">
+                            <h2 class="text-2xl font-bold text-gray-900">Kiran R</h2>
+                            <p class="text-blue-600 font-medium">Data Scientist & AI Engineer</p>
+                        </div>
+                        
+                        <div class="space-y-4">
+                            <div class="flex items-center">
+                                <i data-lucide="mail" class="h-5 w-5 text-gray-400 mr-3"></i>
+                                <span class="text-gray-700">kiran@example.com</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i data-lucide="map-pin" class="h-5 w-5 text-gray-400 mr-3"></i>
+                                <span class="text-gray-700">India</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i data-lucide="calendar" class="h-5 w-5 text-gray-400 mr-3"></i>
+                                <span class="text-gray-700">3+ Years Experience</span>
+                            </div>
+                        </div>
+
+                        <div class="mt-8">
+                            <h3 class="text-lg font-semibold text-gray-900 mb-4">Connect With Me</h3>
+                            <div class="flex space-x-4">
+                                <a href="https://github.com/kiraan12" target="_blank" class="bg-gray-100 p-3 rounded-full hover:bg-gray-200 transition-colors">
+                                    <i data-lucide="github" class="h-5 w-5 text-gray-700"></i>
+                                </a>
+                                <a href="https://www.linkedin.com/in/kiran-r-datascience" target="_blank" class="bg-blue-100 p-3 rounded-full hover:bg-blue-200 transition-colors">
+                                    <i data-lucide="linkedin" class="h-5 w-5 text-blue-700"></i>
+                                </a>
+                                <a href="mailto:kiran@example.com" class="bg-red-100 p-3 rounded-full hover:bg-red-200 transition-colors">
+                                    <i data-lucide="mail" class="h-5 w-5 text-red-700"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Content Section -->
+                <div class="lg:col-span-2">
+                    <!-- Professional Summary -->
+                    <div class="bg-white rounded-lg shadow-lg p-8 mb-8 card-hover">
+                        <h2 class="text-2xl font-bold text-gray-900 mb-6 flex items-center">
+                            <i data-lucide="user" class="h-6 w-6 text-blue-600 mr-3"></i>
+                            Professional Summary
+                        </h2>
+                        <div class="prose prose-lg text-gray-700 space-y-4">
+                            <p>
+                                I am a passionate Data Scientist and AI Engineer with over 3 years of experience in transforming complex data into actionable business insights. My expertise spans across machine learning, deep learning, and AI-powered solutions, with a strong focus on developing innovative models that solve real-world problems.
+                            </p>
+                            <p>
+                                Throughout my career, I have successfully delivered end-to-end data science projects, from data collection and preprocessing to model deployment and monitoring. I specialize in fraud detection systems, predictive analytics, and intelligent automation solutions that drive business value and operational efficiency.
+                            </p>
+                            <p>
+                                My approach combines technical excellence with business acumen, ensuring that every solution I develop is not only technically sound but also aligned with organizational goals. I am committed to staying at the forefront of technological advancements and continuously expanding my skill set to tackle emerging challenges in the data science landscape.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Key Strengths -->
+                    <div class="bg-white rounded-lg shadow-lg p-8 mb-8 card-hover">
+                        <h2 class="text-2xl font-bold text-gray-900 mb-6 flex items-center">
+                            <i data-lucide="star" class="h-6 w-6 text-blue-600 mr-3"></i>
+                            Key Strengths
+                        </h2>
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div class="space-y-4">
+                                <div class="flex items-start">
+                                    <div class="bg-blue-100 p-2 rounded-lg mr-4">
+                                        <i data-lucide="brain" class="h-5 w-5 text-blue-600"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="font-semibold text-gray-900">Machine Learning Expertise</h3>
+                                        <p class="text-gray-600 text-sm">Advanced knowledge in supervised and unsupervised learning algorithms</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start">
+                                    <div class="bg-green-100 p-2 rounded-lg mr-4">
+                                        <i data-lucide="shield-check" class="h-5 w-5 text-green-600"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="font-semibold text-gray-900">Fraud Detection</h3>
+                                        <p class="text-gray-600 text-sm">Specialized in developing AI-powered fraud detection systems</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start">
+                                    <div class="bg-purple-100 p-2 rounded-lg mr-4">
+                                        <i data-lucide="trending-up" class="h-5 w-5 text-purple-600"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="font-semibold text-gray-900">Predictive Analytics</h3>
+                                        <p class="text-gray-600 text-sm">Expert in time series forecasting and predictive modeling</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="space-y-4">
+                                <div class="flex items-start">
+                                    <div class="bg-yellow-100 p-2 rounded-lg mr-4">
+                                        <i data-lucide="database" class="h-5 w-5 text-yellow-600"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="font-semibold text-gray-900">Data Engineering</h3>
+                                        <p class="text-gray-600 text-sm">Proficient in data pipeline development and ETL processes</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start">
+                                    <div class="bg-red-100 p-2 rounded-lg mr-4">
+                                        <i data-lucide="cloud" class="h-5 w-5 text-red-600"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="font-semibold text-gray-900">Cloud Deployment</h3>
+                                        <p class="text-gray-600 text-sm">Experience with AWS, Azure, and GCP for model deployment</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start">
+                                    <div class="bg-indigo-100 p-2 rounded-lg mr-4">
+                                        <i data-lucide="users" class="h-5 w-5 text-indigo-600"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="font-semibold text-gray-900">Team Collaboration</h3>
+                                        <p class="text-gray-600 text-sm">Strong communication and cross-functional team leadership</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Technical Expertise -->
+                    <div class="bg-white rounded-lg shadow-lg p-8 mb-8 card-hover">
+                        <h2 class="text-2xl font-bold text-gray-900 mb-6 flex items-center">
+                            <i data-lucide="code" class="h-6 w-6 text-blue-600 mr-3"></i>
+                            Technical Expertise
+                        </h2>
+                        <div class="grid md:grid-cols-3 gap-6">
+                            <div>
+                                <h3 class="font-semibold text-gray-900 mb-3">Programming Languages</h3>
+                                <ul class="space-y-2 text-gray-600">
+                                    <li class="flex items-center">
+                                        <div class="w-2 h-2 bg-blue-500 rounded-full mr-2"></div>
+                                        Python (Advanced)
+                                    </li>
+                                    <li class="flex items-center">
+                                        <div class="w-2 h-2 bg-green-500 rounded-full mr-2"></div>
+                                        R (Intermediate)
+                                    </li>
+                                    <li class="flex items-center">
+                                        <div class="w-2 h-2 bg-yellow-500 rounded-full mr-2"></div>
+                                        SQL (Advanced)
+                                    </li>
+                                    <li class="flex items-center">
+                                        <div class="w-2 h-2 bg-purple-500 rounded-full mr-2"></div>
+                                        JavaScript (Intermediate)
+                                    </li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-gray-900 mb-3">ML/AI Frameworks</h3>
+                                <ul class="space-y-2 text-gray-600">
+                                    <li class="flex items-center">
+                                        <div class="w-2 h-2 bg-orange-500 rounded-full mr-2"></div>
+                                        TensorFlow
+                                    </li>
+                                    <li class="flex items-center">
+                                        <div class="w-2 h-2 bg-red-500 rounded-full mr-2"></div>
+                                        PyTorch
+                                    </li>
+                                    <li class="flex items-center">
+                                        <div class="w-2 h-2 bg-blue-500 rounded-full mr-2"></div>
+                                        Scikit-learn
+                                    </li>
+                                    <li class="flex items-center">
+                                        <div class="w-2 h-2 bg-green-500 rounded-full mr-2"></div>
+                                        Keras
+                                    </li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-gray-900 mb-3">Tools & Platforms</h3>
+                                <ul class="space-y-2 text-gray-600">
+                                    <li class="flex items-center">
+                                        <div class="w-2 h-2 bg-indigo-500 rounded-full mr-2"></div>
+                                        Jupyter Notebook
+                                    </li>
+                                    <li class="flex items-center">
+                                        <div class="w-2 h-2 bg-pink-500 rounded-full mr-2"></div>
+                                        Docker
+                                    </li>
+                                    <li class="flex items-center">
+                                        <div class="w-2 h-2 bg-gray-500 rounded-full mr-2"></div>
+                                        Git/GitHub
+                                    </li>
+                                    <li class="flex items-center">
+                                        <div class="w-2 h-2 bg-blue-500 rounded-full mr-2"></div>
+                                        Apache Spark
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Achievements -->
+                    <div class="bg-white rounded-lg shadow-lg p-8 card-hover">
+                        <h2 class="text-2xl font-bold text-gray-900 mb-6 flex items-center">
+                            <i data-lucide="trophy" class="h-6 w-6 text-blue-600 mr-3"></i>
+                            Key Achievements
+                        </h2>
+                        <div class="space-y-4">
+                            <div class="border-l-4 border-blue-500 pl-4">
+                                <h3 class="font-semibold text-gray-900">95%+ Accuracy in Fraud Detection</h3>
+                                <p class="text-gray-600">Developed an AI-powered fraud detection system achieving over 95% accuracy in identifying fraudulent transactions</p>
+                            </div>
+                            <div class="border-l-4 border-green-500 pl-4">
+                                <h3 class="font-semibold text-gray-900">Successful Model Deployments</h3>
+                                <p class="text-gray-600">Successfully deployed 5+ machine learning models to production environments with real-time inference capabilities</p>
+                            </div>
+                            <div class="border-l-4 border-purple-500 pl-4">
+                                <h3 class="font-semibold text-gray-900">Cost Reduction Through Automation</h3>
+                                <p class="text-gray-600">Implemented automated data processing pipelines resulting in 40% reduction in manual processing time</p>
+                            </div>
+                            <div class="border-l-4 border-yellow-500 pl-4">
+                                <h3 class="font-semibold text-gray-900">Open Source Contributions</h3>
+                                <p class="text-gray-600">Active contributor to open source projects with 5+ repositories showcasing innovative data science solutions</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h3 class="text-2xl font-bold mb-4">Let's Connect</h3>
+                <p class="text-gray-400 mb-6">Interested in collaboration or have a project in mind?</p>
+                <div class="flex justify-center space-x-6 mb-8">
+                    <a href="https://github.com/kiraan12" target="_blank" class="text-gray-400 hover:text-white transition-colors">
+                        <i data-lucide="github" class="h-6 w-6"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/kiran-r-datascience" target="_blank" class="text-gray-400 hover:text-white transition-colors">
+                        <i data-lucide="linkedin" class="h-6 w-6"></i>
+                    </a>
+                    <a href="mailto:kiran@example.com" class="text-gray-400 hover:text-white transition-colors">
+                        <i data-lucide="mail" class="h-6 w-6"></i>
+                    </a>
+                </div>
+                <p class="text-gray-400">&copy; 2024 Kiran R. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Add fade-in animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.card-hover').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
