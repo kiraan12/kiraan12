@@ -1,0 +1,117 @@
+{
+  "site": {
+    "name": "Kiran R",
+    "title": "Data Scientist",
+    "description": "Data Science portfolio highlighting projects, skills, education, and certifications.",
+    "siteUrl": "https://kiraan12.github.io",
+    "email": "mailto:kiran@example.com",
+    "location": "India"
+  },
+  "social": {
+    "github": "https://github.com/kiraan12",
+    "linkedin": "https://www.linkedin.com/in/kiran-r-datascience"
+  },
+  "analytics": {
+    "measurementId": "G-XXXXXXXXXX"
+  },
+  "siteTechStack": [
+    "HTML5",
+    "Tailwind CSS",
+    "Vanilla JS",
+    "GitHub Pages / Netlify / Vercel"
+  ],
+  "hero": {
+    "tagline": "Data Scientist • ML & Analytics",
+    "intro": "I build end‑to‑end machine learning solutions and data products.",
+    "resumeUrl": "/public/resume.pdf"
+  },
+  "about": {
+    "summary": "Data Scientist specializing in predictive modeling, classification, and time‑series forecasting. Passionate about translating messy, real‑world data into measurable business outcomes."
+  },
+  "projects": [
+    {
+      "slug": "car-price-prediction",
+      "title": "Car Price Prediction",
+      "description": "Predicts used car prices using engineered features and ensemble regression.",
+      "techStack": ["Python", "pandas", "NumPy", "scikit-learn", "Matplotlib"],
+      "metrics": ["MAE reduced by 12% vs baseline", "R² > 0.86 on hold‑out"],
+      "repoUrl": "https://github.com/kiraan12/Car-price-Prediction.git",
+      "tags": ["Regression", "Feature Engineering"]
+    },
+    {
+      "slug": "liver-disease-classification",
+      "title": "Liver Disease Classification",
+      "description": "Classifies liver disease presence from clinical features with robust validation.",
+      "techStack": ["Python", "pandas", "scikit-learn", "imbalanced-learn"],
+      "metrics": ["ROC‑AUC 0.91", "F1 0.88 on test"],
+      "repoUrl": "https://github.com/kiraan12/Liver-Disease-Classification.git",
+      "tags": ["Classification", "Healthcare"]
+    },
+    {
+      "slug": "hybrid-stock-forecasting",
+      "title": "Hybrid Stock Forecasting",
+      "description": "Hybrid statistical + ML pipeline for short‑term stock price forecasting.",
+      "techStack": ["Python", "pandas", "NumPy", "statsmodels", "scikit-learn"],
+      "metrics": ["MAPE < 5% on validation", "Walk‑forward cross‑validation"],
+      "repoUrl": "https://github.com/kiraan12/Hybrid-stock-forecasting.git",
+      "tags": ["Time Series", "Finance"]
+    },
+    {
+      "slug": "hcm-kmeans-cluster-prediction",
+      "title": "HCM — KMeans Cluster Prediction",
+      "description": "Unsupervised clustering to segment entities and discover actionable cohorts.",
+      "techStack": ["Python", "pandas", "scikit-learn", "NumPy"],
+      "metrics": ["Silhouette score > 0.6", "Elbow and silhouette analysis"],
+      "repoUrl": "https://github.com/kiraan12/HCM-KMeans-Cluster-Prediction.git",
+      "tags": ["Clustering", "Unsupervised Learning"]
+    },
+    {
+      "slug": "ai-powered-fraud-detection",
+      "title": "AI‑Powered Fraud Detection",
+      "description": "Supervised learning pipeline to detect anomalous transactions and reduce fraud.",
+      "techStack": ["Python", "pandas", "scikit-learn", "XGBoost", "imbalanced-learn"],
+      "metrics": ["Precision@Top5% > 0.92", "PR‑AUC +18% vs baseline"],
+      "repoUrl": "https://github.com/kiraan12/Emphasizes-AI-powered-fraud-detection.git",
+      "tags": ["Fraud", "Imbalanced Data"]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Your Degree (e.g., B.E. in Computer Science)",
+      "institution": "Your University",
+      "location": "City, Country",
+      "dateRange": "YYYY — YYYY",
+      "coursework": ["Machine Learning", "Statistics", "Data Structures", "Databases"]
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Your Certification Name",
+      "issuer": "Issuing Organization",
+      "issueDate": "YYYY-MM",
+      "credentialId": "ID-XXXX",
+      "credentialUrl": "https://example.com/verify",
+      "logoUrl": "/assets/cert-logos/example.png"
+    }
+  ],
+  "skills": {
+    "Programming": ["Python", "SQL", "R"],
+    "Machine Learning": ["scikit-learn", "XGBoost", "LightGBM", "TensorFlow/Keras"],
+    "Data Engineering": ["pandas", "NumPy", "PySpark"],
+    "Visualization": ["Matplotlib", "Seaborn", "Plotly"],
+    "Databases": ["PostgreSQL", "MySQL", "SQLite"],
+    "MLOps": ["MLflow", "Airflow", "Docker", "Git/GitHub"],
+    "Cloud": ["AWS (S3, EC2)", "GCP (BigQuery)"],
+    "Soft Skills": ["Stakeholder Communication", "Storytelling with Data", "Mentorship"]
+  },
+  "processSteps": [
+    {"name": "Problem Definition", "detail": "Clarify objectives and success metrics"},
+    {"name": "Data Collection", "detail": "Acquire and version raw data"},
+    {"name": "EDA", "detail": "Explore and validate assumptions"},
+    {"name": "Feature Engineering", "detail": "Build expressive features"},
+    {"name": "Modeling", "detail": "Train with robust validation"},
+    {"name": "Evaluation", "detail": "Compare against baselines"},
+    {"name": "Deployment", "detail": "Serve models reliably"},
+    {"name": "Monitoring", "detail": "Track drift and performance"}
+  ]
+}
