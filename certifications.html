@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Certifications & Licenses - Kiran R Data Science Portfolio showcasing professional certifications and credentials">
+    <meta name="keywords" content="data science certifications, machine learning certificates, AWS certifications, professional credentials">
+    <title>Certifications - Kiran R | Data Science Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .card-hover { transition: all 0.3s ease; }
+        .card-hover:hover { transform: translateY(-5px); box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1); }
+        .fade-in { animation: fadeIn 0.6s ease-in; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+        .cert-badge { transition: all 0.3s ease; }
+        .cert-badge:hover { transform: scale(1.05); }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <a href="index.html" class="text-2xl font-bold text-gray-800">Kiran R</a>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Home</a>
+                    <a href="about.html" class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">About</a>
+                    <a href="projects.html" class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Projects</a>
+                    <a href="skills.html" class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Skills</a>
+                    <a href="education.html" class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Education</a>
+                    <a href="certifications.html" class="text-blue-600 px-3 py-2 rounded-md text-sm font-medium">Certifications</a>
+                    <a href="process.html" class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Process</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-button" class="text-gray-700 hover:text-blue-600">
+                        <i data-lucide="menu" class="h-6 w-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-white border-t border-gray-200">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="index.html" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Home</a>
+                <a href="about.html" class="block px-3 py-2 text-gray-700 hover:text-blue-600">About</a>
+                <a href="projects.html" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Projects</a>
+                <a href="skills.html" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Skills</a>
+                <a href="education.html" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Education</a>
+                <a href="certifications.html" class="block px-3 py-2 text-blue-600">Certifications</a>
+                <a href="process.html" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Process</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="gradient-bg pt-24 pb-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center fade-in">
+                <h1 class="text-4xl md:text-5xl font-bold text-white mb-4">Certifications & Licenses</h1>
+                <p class="text-xl text-white opacity-90 max-w-3xl mx-auto">
+                    Professional certifications and credentials demonstrating expertise in data science and technology
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Overview -->
+    <section class="py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Stats -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center mb-16">
+                <div class="bg-white rounded-lg shadow-lg p-6 card-hover">
+                    <div class="text-3xl font-bold text-blue-600 mb-2">12+</div>
+                    <div class="text-gray-600">Professional Certificates</div>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg p-6 card-hover">
+                    <div class="text-3xl font-bold text-green-600 mb-2">5</div>
+                    <div class="text-gray-600">Cloud Certifications</div>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg p-6 card-hover">
+                    <div class="text-3xl font-bold text-purple-600 mb-2">8</div>
+                    <div class="text-gray-600">ML/AI Certificates</div>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg p-6 card-hover">
+                    <div class="text-3xl font-bold text-orange-600 mb-2">3</div>
+                    <div class="text-gray-600">Industry Specializations</div>
+                </div>
+            </div>
+
+            <!-- Certification Categories -->
+            <div class="space-y-12">
+                <!-- Cloud Certifications -->
+                <div class="bg-white rounded-lg shadow-lg p-8 card-hover">
+                    <h2 class="text-2xl font-bold text-gray-900 mb-6 flex items-center">
+                        <i data-lucide="cloud" class="h-6 w-6 text-blue-600 mr-3"></i>
+                        Cloud Platform Certifications
+                    </h2>
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <!-- AWS -->
+                        <div class="border border-gray-200 rounded-lg p-6 cert-badge">
+                            <div class="flex items-center mb-4">
+                                <div class="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center mr-4">
+                                    <span class="text-orange-600 font-bold">AWS</span>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-gray-900">AWS Certified Solutions Architect</h3>
+                                    <p class="text-sm text-gray-600">Amazon Web Services</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-700 text-sm mb-3">
+                                Professional-level certification demonstrating expertise in designing distributed systems on AWS.
+                            </p>
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-green-600 font-medium">Valid</span>
+                                <span class="text-gray-500">Expires: Dec 2025</span>
+                            </div>
+                        </div>
+
+                        <!-- Azure -->
+                        <div class="border border-gray-200 rounded-lg p-6 cert-badge">
+                            <div class="flex items-center mb-4">
+                                <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mr-4">
+                                    <span class="text-blue-600 font-bold text-xs">AZ</span>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-gray-900">Azure Data Scientist Associate</h3>
+                                    <p class="text-sm text-gray-600">Microsoft</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-700 text-sm mb-3">
+                                Validates skills in implementing and running machine learning workloads on Azure.
+                            </p>
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-green-600 font-medium">Valid</span>
+                                <span class="text-gray-500">Expires: Aug 2025</span>
+                            </div>
+                        </div>
+
+                        <!-- GCP -->
+                        <div class="border border-gray-200 rounded-lg p-6 cert-badge">
+                            <div class="flex items-center mb-4">
+                                <div class="w-12 h-12 bg-red-100 rounded-lg flex items-center justify-center mr-4">
+                                    <span class="text-red-600 font-bold text-xs">GCP</span>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-gray-900">Professional ML Engineer</h3>
+                                    <p class="text-sm text-gray-600">Google Cloud</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-700 text-sm mb-3">
+                                Demonstrates ability to design, build, and productionize ML models on Google Cloud.
+                            </p>
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-green-600 font-medium">Valid</span>
+                                <span class="text-gray-500">Expires: Mar 2025</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Machine Learning & AI -->
+                <div class="bg-white rounded-lg shadow-lg p-8 card-hover">
+                    <h2 class="text-2xl font-bold text-gray-900 mb-6 flex items-center">
+                        <i data-lucide="brain" class="h-6 w-6 text-purple-600 mr-3"></i>
+                        Machine Learning & AI Certifications
+                    </h2>
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <!-- TensorFlow -->
+                        <div class="border border-gray-200 rounded-lg p-6 cert-badge">
+                            <div class="flex items-center mb-4">
+                                <div class="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center mr-4">
+                                    <span class="text-orange-600 font-bold text-xs">TF</span>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-gray-900">TensorFlow Developer Certificate</h3>
+                                    <p class="text-sm text-gray-600">Google</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-700 text-sm mb-3">
+                                Demonstrates proficiency in using TensorFlow to solve deep learning and ML problems.
+                            </p>
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-green-600 font-medium">Valid</span>
+                                <span class="text-gray-500">Expires: Jun 2025</span>
+                            </div>
+                        </div>
+
+                        <!-- Coursera ML -->
+                        <div class="border border-gray-200 rounded-lg p-6 cert-badge">
+                            <div class="flex items-center mb-4">
+                                <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mr-4">
+                                    <span class="text-blue-600 font-bold text-xs">ML</span>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-gray-900">Machine Learning Specialization</h3>
+                                    <p class="text-sm text-gray-600">Stanford/Coursera</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-700 text-sm mb-3">
+                                Comprehensive specialization covering supervised learning, unsupervised learning, and best practices.
+                            </p>
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-green-600 font-medium">Completed</span>
+                                <span class="text-gray-500">2023</span>
+                            </div>
+                        </div>
+
+                        <!-- Deep Learning -->
+                        <div class="border border-gray-200 rounded-lg p-6 cert-badge">
+                            <div class="flex items-center mb-4">
+                                <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mr-4">
+                                    <span class="text-purple-600 font-bold text-xs">DL</span>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-gray-900">Deep Learning Specialization</h3>
+                                    <p class="text-sm text-gray-600">deeplearning.ai</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-700 text-sm mb-3">
+                                5-course specialization covering neural networks, CNN, RNN, and deep learning best practices.
+                            </p>
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-green-600 font-medium">Completed</span>
+                                <span class="text-gray-500">2023</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Data Science & Analytics -->
+                <div class="bg-white rounded-lg shadow-lg p-8 card-hover">
+                    <h2 class="text-2xl font-bold text-gray-900 mb-6 flex items-center">
+                        <i data-lucide="bar-chart" class="h-6 w-6 text-green-600 mr-3"></i>
+                        Data Science & Analytics Certifications
+                    </h2>
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <!-- IBM Data Science -->
+                        <div class="border border-gray-200 rounded-lg p-6 cert-badge">
+                            <div class="flex items-center mb-4">
+                                <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mr-4">
+                                    <span class="text-blue-600 font-bold text-xs">IBM</span>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-gray-900">IBM Data Science Professional</h3>
+                                    <p class="text-sm text-gray-600">IBM/Coursera</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-700 text-sm mb-3">
+                                Comprehensive program covering data science methodology, Python, SQL, and machine learning.
+                            </p>
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-green-600 font-medium">Completed</span>
+                                <span class="text-gray-500">2022</span>
+                            </div>
+                        </div>
+
+                        <!-- Google Analytics -->
+                        <div class="border border-gray-200 rounded-lg p-6 cert-badge">
+                            <div class="flex items-center mb-4">
+                                <div class="w-12 h-12 bg-red-100 rounded-lg flex items-center justify-center mr-4">
+                                    <span class="text-red-600 font-bold text-xs">GA</span>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-gray-900">Google Analytics Certified</h3>
+                                    <p class="text-sm text-gray-600">Google</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-700 text-sm mb-3">
+                                Demonstrates proficiency in Google Analytics and digital marketing analytics.
+                            </p>
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-green-600 font-medium">Valid</span>
+                                <span class="text-gray-500">Expires: Sep 2025</span>
+                            </div>
+                        </div>
+
+                        <!-- Tableau -->
+                        <div class="border border-gray-200 rounded-lg p-6 cert-badge">
+                            <div class="flex items-center mb-4">
+                                <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mr-4">
+                                    <span class="text-blue-600 font-bold text-xs">TB</span>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-gray-900">Tableau Desktop Specialist</h3>
+                                    <p class="text-sm text-gray-600">Tableau</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-700 text-sm mb-3">
+                                Entry-level certification demonstrating foundational skills in Tableau Desktop.
+                            </p>
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-green-600 font-medium">Valid</span>
+                                <span class="text-gray-500">Expires: Nov 2025</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Programming & Development -->
+                <div class="bg-white rounded-lg shadow-lg p-8 card-hover">
+                    <h2 class="text-2xl font-bold text-gray-900 mb-6 flex items-center">
+                        <i data-lucide="code" class="h-6 w-6 text-indigo-600 mr-3"></i>
+                        Programming & Development Certifications
+                    </h2>
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <!-- Python Institute -->
+                        <div class="border border-gray-200 rounded-lg p-6 cert-badge">
+                            <div class="flex items-center mb-4">
+                                <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mr-4">
+                                    <span class="text-green-600 font-bold text-xs">PY</span>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-gray-900">PCAP Python Certified</h3>
+                                    <p class="text-sm text-gray-600">Python Institute</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-700 text-sm mb-3">
+                                Associate-level certification demonstrating Python programming skills and best practices.
+                            </p>
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-green-600 font-medium">Valid</span>
+                                <span class="text-gray-500">Lifetime</span>
+                            </div>
+                        </div>
+
+                        <!-- MongoDB -->
+                        <div class="border border-gray-200 rounded-lg p-6 cert-badge">
+                            <div class="flex items-center mb-4">
+                                <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mr-4">
+                                    <span class="text-green-600 font-bold text-xs">MG</span>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-gray-900">MongoDB Developer</h3>
+                                    <p class="text-sm text-gray-600">MongoDB University</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-700 text-sm mb-3">
+                                Demonstrates proficiency in MongoDB database development and administration.
+                            </p>
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-green-600 font-medium">Completed</span>
+                                <span class="text-gray-500">2023</span>
+                            </div>
+                        </div>
+
+                        <!-- Docker -->
+                        <div class="border border-gray-200 rounded-lg p-6 cert-badge">
+                            <div class="flex items-center mb-4">
+                                <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mr-4">
+                                    <span class="text-blue-600 font-bold text-xs">DK</span>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-gray-900">Docker Certified Associate</h3>
+                                    <p class="text-sm text-gray-600">Docker Inc.</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-700 text-sm mb-3">
+                                Validates skills in containerization, Docker fundamentals, and container orchestration.
+                            </p>
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-green-600 font-medium">Valid</span>
+                                <span class="text-gray-500">Expires: Jan 2026</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Industry Specializations -->
+                <div class="bg-white rounded-lg shadow-lg p-8 card-hover">
+                    <h2 class="text-2xl font-bold text-gray-900 mb-6 flex items-center">
+                        <i data-lucide="award" class="h-6 w-6 text-yellow-600 mr-3"></i>
+                        Industry Specializations
+                    </h2>
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <!-- Fraud Detection -->
+                        <div class="border border-gray-200 rounded-lg p-6 cert-badge">
+                            <div class="flex items-center mb-4">
+                                <div class="w-12 h-12 bg-red-100 rounded-lg flex items-center justify-center mr-4">
+                                    <i data-lucide="shield-alert" class="h-6 w-6 text-red-600"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-gray-900">Financial Crime Prevention</h3>
+                                    <p class="text-sm text-gray-600">ACAMS</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-700 text-sm mb-3">
+                                Specialized certification in anti-money laundering and fraud detection methodologies.
+                            </p>
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-green-600 font-medium">Valid</span>
+                                <span class="text-gray-500">Expires: Apr 2025</span>
+                            </div>
+                        </div>
+
+                        <!-- Healthcare Analytics -->
+                        <div class="border border-gray-200 rounded-lg p-6 cert-badge">
+                            <div class="flex items-center mb-4">
+                                <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mr-4">
+                                    <i data-lucide="activity" class="h-6 w-6 text-green-600"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-gray-900">Healthcare Data Analytics</h3>
+                                    <p class="text-sm text-gray-600">HIMSS</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-700 text-sm mb-3">
+                                Certification focusing on healthcare data analysis and medical informatics applications.
+                            </p>
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-green-600 font-medium">Completed</span>
+                                <span class="text-gray-500">2023</span>
+                            </div>
+                        </div>
+
+                        <!-- Financial Analytics -->
+                        <div class="border border-gray-200 rounded-lg p-6 cert-badge">
+                            <div class="flex items-center mb-4">
+                                <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mr-4">
+                                    <i data-lucide="trending-up" class="h-6 w-6 text-blue-600"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-gray-900">Financial Risk Analytics</h3>
+                                    <p class="text-sm text-gray-600">CFA Institute</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-700 text-sm mb-3">
+                                Specialized program in quantitative finance and risk management using data science.
+                            </p>
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-green-600 font-medium">Completed</span>
+                                <span class="text-gray-500">2022</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certification Timeline -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-gray-900 text-center mb-12">Certification Journey</h2>
+            <div class="max-w-4xl mx-auto">
+                <div class="relative">
+                    <!-- Timeline line -->
+                    <div class="absolute left-1/2 transform -translate-x-px h-full w-0.5 bg-gray-300"></div>
+                    
+                    <!-- Timeline items -->
+                    <div class="space-y-12">
+                        <div class="relative flex items-center">
+                            <div class="flex-1 text-right pr-8">
+                                <h3 class="text-lg font-semibold text-gray-900">2024</h3>
+                                <p class="text-gray-600">Advanced Cloud & AI Certifications</p>
+                            </div>
+                            <div class="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 bg-blue-600 rounded-full border-4 border-white shadow"></div>
+                            <div class="flex-1 pl-8">
+                                <div class="bg-gray-50 rounded-lg p-4">
+                                    <p class="text-sm text-gray-700">AWS Solutions Architect, Azure Data Scientist, GCP ML Engineer</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="relative flex items-center">
+                            <div class="flex-1 text-right pr-8">
+                                <div class="bg-gray-50 rounded-lg p-4">
+                                    <p class="text-sm text-gray-700">TensorFlow Developer, Deep Learning Specialization</p>
+                                </div>
+                            </div>
+                            <div class="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 bg-green-600 rounded-full border-4 border-white shadow"></div>
+                            <div class="flex-1 pl-8">
+                                <h3 class="text-lg font-semibold text-gray-900">2023</h3>
+                                <p class="text-gray-600">Machine Learning & Deep Learning Focus</p>
+                            </div>
+                        </div>
+
+                        <div class="relative flex items-center">
+                            <div class="flex-1 text-right pr-8">
+                                <h3 class="text-lg font-semibold text-gray-900">2022</h3>
+                                <p class="text-gray-600">Data Science Foundation</p>
+                            </div>
+                            <div class="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 bg-purple-600 rounded-full border-4 border-white shadow"></div>
+                            <div class="flex-1 pl-8">
+                                <div class="bg-gray-50 rounded-lg p-4">
+                                    <p class="text-sm text-gray-700">IBM Data Science Professional, Python Certification</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h3 class="text-2xl font-bold mb-4">Let's Connect</h3>
+                <p class="text-gray-400 mb-6">Interested in collaboration or have a project in mind?</p>
+                <div class="flex justify-center space-x-6 mb-8">
+                    <a href="https://github.com/kiraan12" target="_blank" class="text-gray-400 hover:text-white transition-colors">
+                        <i data-lucide="github" class="h-6 w-6"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/kiran-r-datascience" target="_blank" class="text-gray-400 hover:text-white transition-colors">
+                        <i data-lucide="linkedin" class="h-6 w-6"></i>
+                    </a>
+                    <a href="mailto:kiran@example.com" class="text-gray-400 hover:text-white transition-colors">
+                        <i data-lucide="mail" class="h-6 w-6"></i>
+                    </a>
+                </div>
+                <p class="text-gray-400">&copy; 2024 Kiran R. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Add fade-in animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.card-hover, .cert-badge').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>

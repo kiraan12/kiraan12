@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Data Science Process - Kiran R showcasing systematic approach to data science projects and methodology">
+    <meta name="keywords" content="data science process, methodology, workflow, machine learning pipeline, data analysis">
+    <title>Data Science Process - Kiran R | Data Science Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .card-hover { transition: all 0.3s ease; }
+        .card-hover:hover { transform: translateY(-5px); box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1); }
+        .fade-in { animation: fadeIn 0.6s ease-in; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+        .process-step { position: relative; }
+        .process-step::after { content: ''; position: absolute; top: 50%; right: -20px; transform: translateY(-50%); width: 0; height: 0; border-left: 10px solid #3b82f6; border-top: 8px solid transparent; border-bottom: 8px solid transparent; }
+        .process-step:last-child::after { display: none; }
+        .methodology-card { background: linear-gradient(145deg, #ffffff 0%, #f8fafc 100%); }
+        @media (max-width: 768px) { .process-step::after { display: none; } }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <a href="index.html" class="text-2xl font-bold text-gray-800">Kiran R</a>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Home</a>
+                    <a href="about.html" class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">About</a>
+                    <a href="projects.html" class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Projects</a>
+                    <a href="skills.html" class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Skills</a>
+                    <a href="education.html" class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Education</a>
+                    <a href="certifications.html" class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Certifications</a>
+                    <a href="process.html" class="text-blue-600 px-3 py-2 rounded-md text-sm font-medium">Process</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-button" class="text-gray-700 hover:text-blue-600">
+                        <i data-lucide="menu" class="h-6 w-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-white border-t border-gray-200">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="index.html" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Home</a>
+                <a href="about.html" class="block px-3 py-2 text-gray-700 hover:text-blue-600">About</a>
+                <a href="projects.html" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Projects</a>
+                <a href="skills.html" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Skills</a>
+                <a href="education.html" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Education</a>
+                <a href="certifications.html" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Certifications</a>
+                <a href="process.html" class="block px-3 py-2 text-blue-600">Process</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="gradient-bg pt-24 pb-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center fade-in">
+                <h1 class="text-4xl md:text-5xl font-bold text-white mb-4">My Data Science Process</h1>
+                <p class="text-xl text-white opacity-90 max-w-3xl mx-auto">
+                    A systematic and proven methodology for delivering successful data science solutions from conception to deployment
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Overview -->
+    <section class="py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">End-to-End Data Science Workflow</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto">
+                    My approach follows industry best practices and ensures reproducible, scalable, and business-aligned solutions
+                </p>
+            </div>
+
+            <!-- Process Steps -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
+                <div class="process-step methodology-card rounded-lg shadow-lg p-6 card-hover text-center">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-lucide="target" class="h-8 w-8 text-blue-600"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2">1. Problem Definition</h3>
+                    <p class="text-gray-600 text-sm">Understanding business objectives and defining clear, measurable goals</p>
+                </div>
+
+                <div class="process-step methodology-card rounded-lg shadow-lg p-6 card-hover text-center">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-lucide="database" class="h-8 w-8 text-green-600"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2">2. Data Collection</h3>
+                    <p class="text-gray-600 text-sm">Gathering relevant data from multiple sources and ensuring data quality</p>
+                </div>
+
+                <div class="process-step methodology-card rounded-lg shadow-lg p-6 card-hover text-center">
+                    <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-lucide="search" class="h-8 w-8 text-purple-600"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2">3. Data Exploration</h3>
+                    <p class="text-gray-600 text-sm">Analyzing data patterns, distributions, and relationships through EDA</p>
+                </div>
+
+                <div class="process-step methodology-card rounded-lg shadow-lg p-6 card-hover text-center">
+                    <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-lucide="settings" class="h-8 w-8 text-orange-600"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2">4. Data Preprocessing</h3>
+                    <p class="text-gray-600 text-sm">Cleaning, transforming, and preparing data for machine learning models</p>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="process-step methodology-card rounded-lg shadow-lg p-6 card-hover text-center">
+                    <div class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-lucide="brain" class="h-8 w-8 text-red-600"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2">5. Model Development</h3>
+                    <p class="text-gray-600 text-sm">Building and training machine learning models with optimal algorithms</p>
+                </div>
+
+                <div class="process-step methodology-card rounded-lg shadow-lg p-6 card-hover text-center">
+                    <div class="w-16 h-16 bg-indigo-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-lucide="check-circle" class="h-8 w-8 text-indigo-600"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2">6. Model Evaluation</h3>
+                    <p class="text-gray-600 text-sm">Rigorous testing and validation using appropriate metrics and techniques</p>
+                </div>
+
+                <div class="process-step methodology-card rounded-lg shadow-lg p-6 card-hover text-center">
+                    <div class="w-16 h-16 bg-teal-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-lucide="rocket" class="h-8 w-8 text-teal-600"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2">7. Deployment</h3>
+                    <p class="text-gray-600 text-sm">Implementing models in production environments with proper monitoring</p>
+                </div>
+
+                <div class="process-step methodology-card rounded-lg shadow-lg p-6 card-hover text-center">
+                    <div class="w-16 h-16 bg-pink-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-lucide="refresh-cw" class="h-8 w-8 text-pink-600"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2">8. Monitoring & Iteration</h3>
+                    <p class="text-gray-600 text-sm">Continuous monitoring and improvement of deployed solutions</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed Process -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-gray-900 text-center mb-12">Detailed Methodology</h2>
+            
+            <div class="space-y-12">
+                <!-- Problem Definition -->
+                <div class="bg-gray-50 rounded-lg shadow-lg p-8 card-hover">
+                    <div class="flex items-start">
+                        <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mr-6 flex-shrink-0">
+                            <i data-lucide="target" class="h-6 w-6 text-blue-600"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-2xl font-bold text-gray-900 mb-4">1. Problem Definition & Business Understanding</h3>
+                            <div class="grid md:grid-cols-2 gap-8">
+                                <div>
+                                    <h4 class="font-semibold text-gray-900 mb-3">Key Activities:</h4>
+                                    <ul class="space-y-2 text-gray-700">
+                                        <li class="flex items-center">
+                                            <div class="w-2 h-2 bg-blue-500 rounded-full mr-3"></div>
+                                            Stakeholder interviews and requirement gathering
+                                        </li>
+                                        <li class="flex items-center">
+                                            <div class="w-2 h-2 bg-blue-500 rounded-full mr-3"></div>
+                                            Business objective definition and success metrics
+                                        </li>
+                                        <li class="flex items-center">
+                                            <div class="w-2 h-2 bg-blue-500 rounded-full mr-3"></div>
+                                            Problem framing and scope definition
+                                        </li>
+                                        <li class="flex items-center">
+                                            <div class="w-2 h-2 bg-blue-500 rounded-full mr-3"></div>
+                                            Feasibility assessment and timeline planning
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900 mb-3">Deliverables:</h4>
+                                    <ul class="space-y-2 text-gray-700">
+                                        <li class="flex items-center">
+                                            <i data-lucide="file-text" class="h-4 w-4 text-gray-500 mr-2"></i>
+                                            Project charter and requirements document
+                                        </li>
+                                        <li class="flex items-center">
+                                            <i data-lucide="file-text" class="h-4 w-4 text-gray-500 mr-2"></i>
+                                            Success criteria and KPI definitions
+                                        </li>
+                                        <li class="flex items-center">
+                                            <i data-lucide="file-text" class="h-4 w-4 text-gray-500 mr-2"></i>
+                                            Project timeline and resource allocation
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Data Collection -->
+                <div class="bg-gray-50 rounded-lg shadow-lg p-8 card-hover">
+                    <div class="flex items-start">
+                        <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mr-6 flex-shrink-0">
+                            <i data-lucide="database" class="h-6 w-6 text-green-600"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-2xl font-bold text-gray-900 mb-4">2. Data Collection & Acquisition</h3>
+                            <div class="grid md:grid-cols-2 gap-8">
+                                <div>
+                                    <h4 class="font-semibold text-gray-900 mb-3">Data Sources:</h4>
+                                    <ul class="space-y-2 text-gray-700">
+                                        <li class="flex items-center">
+                                            <div class="w-2 h-2 bg-green-500 rounded-full mr-3"></div>
+                                            Internal databases and data warehouses
+                                        </li>
+                                        <li class="flex items-center">
+                                            <div class="w-2 h-2 bg-green-500 rounded-full mr-3"></div>
+                                            External APIs and third-party data providers
+                                        </li>
+                                        <li class="flex items-center">
+                                            <div class="w-2 h-2 bg-green-500 rounded-full mr-3"></div>
+                                            Web scraping and public datasets
+                                        </li>
+                                        <li class="flex items-center">
+                                            <div class="w-2 h-2 bg-green-500 rounded-full mr-3"></div>
+                                            Real-time streaming data sources
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900 mb-3">Quality Assurance:</h4>
+                                    <ul class="space-y-2 text-gray-700">
+                                        <li class="flex items-center">
+                                            <i data-lucide="shield-check" class="h-4 w-4 text-gray-500 mr-2"></i>
+                                            Data validation and integrity checks
+                                        </li>
+                                        <li class="flex items-center">
+                                            <i data-lucide="shield-check" class="h-4 w-4 text-gray-500 mr-2"></i>
+                                            Privacy and compliance verification
+                                        </li>
+                                        <li class="flex items-center">
+                                            <i data-lucide="shield-check" class="h-4 w-4 text-gray-500 mr-2"></i>
+                                            Data lineage documentation
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Data Exploration -->
+                <div class="bg-gray-50 rounded-lg shadow-lg p-8 card-hover">
+                    <div class="flex items-start">
+                        <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mr-6 flex-shrink-0">
+                            <i data-lucide="search" class="h-6 w-6 text-purple-600"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-2xl font-bold text-gray-900 mb-4">3. Exploratory Data Analysis (EDA)</h3>
+                            <div class="grid md:grid-cols-3 gap-6">
+                                <div>
+                                    <h4 class="font-semibold text-gray-900 mb-3">Statistical Analysis:</h4>
+                                    <ul class="space-y-2 text-gray-700 text-sm">
+                                        <li>• Descriptive statistics</li>
+                                        <li>• Distribution analysis</li>
+                                        <li>• Correlation matrices</li>
+                                        <li>• Outlier detection</li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900 mb-3">Visualization:</h4>
+                                    <ul class="space-y-2 text-gray-700 text-sm">
+                                        <li>• Histograms and box plots</li>
+                                        <li>• Scatter plots and heatmaps</li>
+                                        <li>• Time series plots</li>
+                                        <li>• Interactive dashboards</li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900 mb-3">Pattern Discovery:</h4>
+                                    <ul class="space-y-2 text-gray-700 text-sm">
+                                        <li>• Feature relationships</li>
+                                        <li>• Seasonal patterns</li>
+                                        <li>• Anomaly identification</li>
+                                        <li>• Data quality issues</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Model Development -->
+                <div class="bg-gray-50 rounded-lg shadow-lg p-8 card-hover">
+                    <div class="flex items-start">
+                        <div class="w-12 h-12 bg-red-100 rounded-lg flex items-center justify-center mr-6 flex-shrink-0">
+                            <i data-lucide="brain" class="h-6 w-6 text-red-600"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-2xl font-bold text-gray-900 mb-4">5. Model Development & Training</h3>
+                            <div class="grid md:grid-cols-2 gap-8">
+                                <div>
+                                    <h4 class="font-semibold text-gray-900 mb-3">Algorithm Selection:</h4>
+                                    <div class="space-y-3">
+                                        <div class="bg-white rounded-lg p-4 border-l-4 border-blue-500">
+                                            <h5 class="font-medium text-gray-900">Supervised Learning</h5>
+                                            <p class="text-sm text-gray-600">Random Forest, XGBoost, Neural Networks</p>
+                                        </div>
+                                        <div class="bg-white rounded-lg p-4 border-l-4 border-green-500">
+                                            <h5 class="font-medium text-gray-900">Unsupervised Learning</h5>
+                                            <p class="text-sm text-gray-600">K-means, DBSCAN, PCA</p>
+                                        </div>
+                                        <div class="bg-white rounded-lg p-4 border-l-4 border-purple-500">
+                                            <h5 class="font-medium text-gray-900">Deep Learning</h5>
+                                            <p class="text-sm text-gray-600">CNN, LSTM, Transformers</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900 mb-3">Best Practices:</h4>
+                                    <ul class="space-y-2 text-gray-700">
+                                        <li class="flex items-center">
+                                            <div class="w-2 h-2 bg-red-500 rounded-full mr-3"></div>
+                                            Cross-validation and hyperparameter tuning
+                                        </li>
+                                        <li class="flex items-center">
+                                            <div class="w-2 h-2 bg-red-500 rounded-full mr-3"></div>
+                                            Feature engineering and selection
+                                        </li>
+                                        <li class="flex items-center">
+                                            <div class="w-2 h-2 bg-red-500 rounded-full mr-3"></div>
+                                            Ensemble methods and model stacking
+                                        </li>
+                                        <li class="flex items-center">
+                                            <div class="w-2 h-2 bg-red-500 rounded-full mr-3"></div>
+                                            Regularization and overfitting prevention
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Deployment -->
+                <div class="bg-gray-50 rounded-lg shadow-lg p-8 card-hover">
+                    <div class="flex items-start">
+                        <div class="w-12 h-12 bg-teal-100 rounded-lg flex items-center justify-center mr-6 flex-shrink-0">
+                            <i data-lucide="rocket" class="h-6 w-6 text-teal-600"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-2xl font-bold text-gray-900 mb-4">7. Model Deployment & Production</h3>
+                            <div class="grid md:grid-cols-3 gap-6">
+                                <div>
+                                    <h4 class="font-semibold text-gray-900 mb-3">Deployment Options:</h4>
+                                    <ul class="space-y-2 text-gray-700 text-sm">
+                                        <li>• REST API endpoints</li>
+                                        <li>• Batch processing pipelines</li>
+                                        <li>• Real-time streaming</li>
+                                        <li>• Edge deployment</li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900 mb-3">Infrastructure:</h4>
+                                    <ul class="space-y-2 text-gray-700 text-sm">
+                                        <li>• Docker containerization</li>
+                                        <li>• Kubernetes orchestration</li>
+                                        <li>• Cloud platform integration</li>
+                                        <li>• CI/CD pipelines</li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900 mb-3">Monitoring:</h4>
+                                    <ul class="space-y-2 text-gray-700 text-sm">
+                                        <li>• Performance metrics</li>
+                                        <li>• Data drift detection</li>
+                                        <li>• Model degradation alerts</li>
+                                        <li>• Business impact tracking</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools & Technologies -->
+    <section class="py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-gray-900 text-center mb-12">Tools & Technologies in My Workflow</h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Data Collection -->
+                <div class="bg-white rounded-lg shadow-lg p-6 card-hover">
+                    <h3 class="text-lg font-semibold text-gray-900 mb-4 flex items-center">
+                        <i data-lucide="download" class="h-5 w-5 text-blue-600 mr-2"></i>
+                        Data Collection
+                    </h3>
+                    <div class="space-y-2">
+                        <span class="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded">Python</span>
+                        <span class="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded">SQL</span>
+                        <span class="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded">Apache Spark</span>
+                        <span class="inline-block bg-orange-100 text-orange-800 text-xs px-2 py-1 rounded">Beautiful Soup</span>
+                        <span class="inline-block bg-red-100 text-red-800 text-xs px-2 py-1 rounded">APIs</span>
+                    </div>
+                </div>
+
+                <!-- Analysis -->
+                <div class="bg-white rounded-lg shadow-lg p-6 card-hover">
+                    <h3 class="text-lg font-semibold text-gray-900 mb-4 flex items-center">
+                        <i data-lucide="bar-chart" class="h-5 w-5 text-green-600 mr-2"></i>
+                        Analysis & EDA
+                    </h3>
+                    <div class="space-y-2">
+                        <span class="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded">Pandas</span>
+                        <span class="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded">NumPy</span>
+                        <span class="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded">Matplotlib</span>
+                        <span class="inline-block bg-orange-100 text-orange-800 text-xs px-2 py-1 rounded">Seaborn</span>
+                        <span class="inline-block bg-red-100 text-red-800 text-xs px-2 py-1 rounded">Plotly</span>
+                    </div>
+                </div>
+
+                <!-- Modeling -->
+                <div class="bg-white rounded-lg shadow-lg p-6 card-hover">
+                    <h3 class="text-lg font-semibold text-gray-900 mb-4 flex items-center">
+                        <i data-lucide="brain" class="h-5 w-5 text-purple-600 mr-2"></i>
+                        Modeling
+                    </h3>
+                    <div class="space-y-2">
+                        <span class="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded">Scikit-learn</span>
+                        <span class="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded">TensorFlow</span>
+                        <span class="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded">PyTorch</span>
+                        <span class="inline-block bg-orange-100 text-orange-800 text-xs px-2 py-1 rounded">XGBoost</span>
+                        <span class="inline-block bg-red-100 text-red-800 text-xs px-2 py-1 rounded">Keras</span>
+                    </div>
+                </div>
+
+                <!-- Deployment -->
+                <div class="bg-white rounded-lg shadow-lg p-6 card-hover">
+                    <h3 class="text-lg font-semibold text-gray-900 mb-4 flex items-center">
+                        <i data-lucide="rocket" class="h-5 w-5 text-orange-600 mr-2"></i>
+                        Deployment
+                    </h3>
+                    <div class="space-y-2">
+                        <span class="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded">Docker</span>
+                        <span class="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded">Flask</span>
+                        <span class="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded">AWS</span>
+                        <span class="inline-block bg-orange-100 text-orange-800 text-xs px-2 py-1 rounded">Kubernetes</span>
+                        <span class="inline-block bg-red-100 text-red-800 text-xs px-2 py-1 rounded">MLflow</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Study Example -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-gray-900 text-center mb-12">Process in Action: Fraud Detection Case Study</h2>
+            
+            <div class="bg-gradient-to-r from-red-50 to-pink-50 rounded-lg p-8">
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-4">Project Overview</h3>
+                        <p class="text-gray-700 mb-4">
+                            Developed an AI-powered fraud detection system for a financial services company, 
+                            achieving 95%+ accuracy while reducing false positives by 40%.
+                        </p>
+                        <div class="space-y-3">
+                            <div class="flex items-center">
+                                <i data-lucide="clock" class="h-4 w-4 text-gray-500 mr-2"></i>
+                                <span class="text-sm text-gray-600">Duration: 3 months</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i data-lucide="users" class="h-4 w-4 text-gray-500 mr-2"></i>
+                                <span class="text-sm text-gray-600">Team: 4 data scientists</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i data-lucide="database" class="h-4 w-4 text-gray-500 mr-2"></i>
+                                <span class="text-sm text-gray-600">Data: 10M+ transactions</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-4">Key Results</h3>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="bg-white rounded-lg p-4 text-center">
+                                <div class="text-2xl font-bold text-green-600">95.2%</div>
+                                <div class="text-sm text-gray-600">Accuracy</div>
+                            </div>
+                            <div class="bg-white rounded-lg p-4 text-center">
+                                <div class="text-2xl font-bold text-blue-600">40%</div>
+                                <div class="text-sm text-gray-600">↓ False Positives</div>
+                            </div>
+                            <div class="bg-white rounded-lg p-4 text-center">
+                                <div class="text-2xl font-bold text-purple-600">$2M</div>
+                                <div class="text-sm text-gray-600">Annual Savings</div>
+                            </div>
+                            <div class="bg-white rounded-lg p-4 text-center">
+                                <div class="text-2xl font-bold text-orange-600">100ms</div>
+                                <div class="text-sm text-gray-600">Response Time</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h3 class="text-2xl font-bold mb-4">Let's Connect</h3>
+                <p class="text-gray-400 mb-6">Interested in collaboration or have a project in mind?</p>
+                <div class="flex justify-center space-x-6 mb-8">
+                    <a href="https://github.com/kiraan12" target="_blank" class="text-gray-400 hover:text-white transition-colors">
+                        <i data-lucide="github" class="h-6 w-6"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/kiran-r-datascience" target="_blank" class="text-gray-400 hover:text-white transition-colors">
+                        <i data-lucide="linkedin" class="h-6 w-6"></i>
+                    </a>
+                    <a href="mailto:kiran@example.com" class="text-gray-400 hover:text-white transition-colors">
+                        <i data-lucide="mail" class="h-6 w-6"></i>
+                    </a>
+                </div>
+                <p class="text-gray-400">&copy; 2024 Kiran R. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Add fade-in animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.card-hover').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
